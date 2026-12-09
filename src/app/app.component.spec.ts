@@ -28,6 +28,7 @@ describe('AppComponent', () => {
     expect(compiled.textContent).toContain('Angular Tech Lead');
     expect(compiled.textContent).toContain('Sep 2022');
     expect(compiled.textContent).toContain('Elasticsearch Data Management Dashboard');
+    expect(compiled.querySelector('nav[aria-label="Profile links"]')).toBeNull();
     expect(compiled.querySelector('a[download], a[href$=".pdf"]')).toBeNull();
   });
   it('switches from experience to skills via the section control', () => {
