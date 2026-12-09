@@ -41,14 +41,18 @@
   padding: 25px 7px;
 }
 
-.nav-item > a {
+.nav-item > button {
+  width: 100%;
+  background: none;
+  border: 0;
+  cursor: pointer;
   font-family: var(--fs-heading-font);
   color: var(--clr-text);
   font-weight: bold;
 }
 
 .nav-item:has(.active) {
-  a {
+  button {
     color: var(--clr-primary);
   }
 

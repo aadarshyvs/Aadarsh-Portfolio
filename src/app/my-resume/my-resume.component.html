@@ -1,27 +1,24 @@
 <div class="resumeWrapper">
   <div class="resumeTitle">
-    <h6 class="text-theme"> Professional Experience Since January 2022</h6>
-    <h2>My Resume</h2>
+    <p class="text-theme">Angular frontend development since September 2022</p>
+    <h2>Experience &amp; skills</h2>
   </div>
-  <div class="resumeSections">
+  <nav class="resumeSections" aria-label="Portfolio sections">
     <ul class="nav">
-      <li class="nav-item">
-        <a  class="nav-link" (click)="showingTab ='Education'" aria-current="page" [ngClass]="{'active': showingTab =='Education'}">Education</a>
-      </li>
-      <li class="nav-item">
-        <a  class="nav-link" (click)="showingTab ='Skills'" [ngClass]="{'active': showingTab =='Skills'}">Professional Skills</a>
-      </li>
-      <li class="nav-item">
-        <a  class="nav-link" (click)="showingTab ='Experience'" [ngClass]="{'active': showingTab =='Experience'}">Experience</a>
-      </li>
-      <li class="nav-item">
-        <a  class="nav-link" (click)="showingTab ='Awards'" [ngClass]="{'active': showingTab =='Awards'}">Awards</a>
+      <li class="nav-item" *ngFor="let section of sections">
+        <button type="button" class="nav-link" (click)="showingTab = section.id"
+          [class.active]="showingTab === section.id"
+          [attr.aria-pressed]="showingTab === section.id" aria-controls="portfolio-section">
+          {{ section.label }}
+        </button>
       </li>
     </ul>
-  </div>
-  <app-education-resume *ngIf="showingTab =='Education'"></app-education-resume>
-  <app-skills-resume *ngIf="showingTab =='Skills'"></app-skills-resume>
-  <app-experience-resume *ngIf="showingTab =='Experience'"></app-experience-resume>
-  <app-awards-resume *ngIf="showingTab =='Awards'"></app-awards-resume>
+  </nav>
+  <div id="portfolio-section">
+    <app-education-resume *ngIf="showingTab =='Education'"></app-education-resume>
+    <app-skills-resume *ngIf="showingTab =='Skills'"></app-skills-resume>
+    <app-experience-resume *ngIf="showingTab =='Experience'"></app-experience-resume>
+    <app-awards-resume *ngIf="showingTab =='Awards'"></app-awards-resume>
 
+  </div>
 </div>

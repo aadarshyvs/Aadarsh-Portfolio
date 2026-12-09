@@ -16,19 +16,19 @@ export class ExperienceResumeComponent {
             "title": "CHAMP \u2014 Enterprise Licensing Platform Migration",
             "duration": "Sep 2022 \u2013 Present",
             "grade": "Angular Frontend Architecture",
-            "summary": "Sole architect and UI owner for a greenfield migration replacing ECMS and reducing licensing costs by 80%. Designed module structure, state management, REST API integration and Keycloak/MSAL authentication. Built server-side Ag-Grid Community pagination, sorting and filtering, CSV processing, XML-based ADI search, BPMN visualization and Drools rule configuration. Lazy loading and code splitting reduced initial load time by 30%."
+            "summary": "Designed the frontend architecture from scratch as sole UI owner. Built server-side pagination, sorting and filtering with AG Grid Community, plus role-based access with Keycloak and MSAL and visual workflows from BPMN definitions. The migration reduced licensing costs by 80%; lazy loading and code splitting reduced initial load time by 30%."
         },
         {
             "title": "Security Report Aggregation Tool",
             "duration": "2024 \u2013 Present",
             "grade": "Internal Utility \u00b7 Angular Full Stack",
-            "summary": "Built a centralized dashboard for security reports from Veracode, SonarQube and Prisma across the Cox account. Automated SonarQube reporting for 15 services, reducing manual effort from 2 hours to 5 minutes and helping teams track vulnerabilities and application health."
+            "summary": "Built a centralized dashboard for security reports from Veracode, SonarQube and Prisma for multiple internal teams. Automated SonarQube reporting for 15 services, reducing manual effort from 2 hours to 5 minutes and helping teams track vulnerabilities and application health."
         },
         {
             "title": "NoSQL / Elasticsearch Data Management Dashboard",
             "duration": "2024 \u2013 Present",
             "grade": "Internal Utility \u00b7 Angular Full Stack",
-            "summary": "Created an Ag-Grid index dashboard with health, document counts, store sizes and CSV export. Built a mapping-driven document explorer with field selection, advanced filters, raw JSON queries and Scroll API integration. Added document viewing, editing, saving and deletion, a typed HTTP service and configurable environments."
+            "summary": "Built an Angular dashboard and document explorer for Elasticsearch. Used AG Grid to generate columns from index mappings, added field selection and advanced filters, and integrated typed API calls and CSV export."
         }
     ]
 };
@@ -39,7 +39,7 @@ export class ExperienceResumeComponent {
             "title": "Capgemini \u2014 Angular Tech Lead",
             "duration": "Sep 2022 \u2013 Present",
             "grade": "Senior Analyst grade",
-            "summary": "Own frontend delivery from architecture and client requirements through UX decisions, code reviews and production deployments. Build enterprise interfaces with Angular, TypeScript, RxJS, Ag-Grid and advanced CSS. Mentor junior developers and maintain critical UI tests with Jasmine and Karma. Support Java/Spring REST endpoints, data contracts and auth token handling when needed. Use Claude, GPT, Windsurf and Codeium across the SDLC, achieving about 25% productivity gains. Received Innovation and Customer Delight awards."
+            "summary": "Own frontend delivery from architecture and client requirements through UX decisions, code reviews and production deployments. Build enterprise interfaces with Angular, TypeScript, RxJS, AG Grid and advanced CSS. Mentor junior developers and maintain critical UI tests with Jasmine and Karma. Support Java/Spring REST endpoints, data contracts and auth token handling when needed. Use AI tools for design, coding, debugging and documentation, improving delivery efficiency by about 25%. Received Innovation and Customer Delight awards."
         },
         {
             "title": "Capgemini \u2014 Analyst (Intern)",

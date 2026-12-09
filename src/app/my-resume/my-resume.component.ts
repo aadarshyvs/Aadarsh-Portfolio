@@ -14,5 +14,12 @@ import { SkillsResumeComponent } from '../skills-resume/skills-resume.component'
     imports: [FormsModule, ReactiveFormsModule, CommonModule, EducationResumeComponent, ExperienceResumeComponent, AwardsResumeComponent,SkillsResumeComponent]
 })
 export class MyResumeComponent {
-showingTab: any = 'Education';
+  readonly sections = [
+    { id: 'Experience', label: 'Experience & Projects' },
+    { id: 'Skills', label: 'Professional Skills' },
+    { id: 'Awards', label: 'Awards' },
+    { id: 'Education', label: 'Education' },
+  ] as const;
+
+  showingTab: typeof this.sections[number]['id'] = 'Experience';
 }

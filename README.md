@@ -1,27 +1,26 @@
-# AadarshPortfolio
+# Aadarsh Yedire | Angular Portfolio
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 17.0.10.
+I'm an Angular Tech Lead and frontend architect at Capgemini. I build enterprise UIs with Angular, TypeScript, RxJS and AG Grid, and lead frontend delivery from architecture through production.
 
-## Development server
+## Selected work
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+- **Enterprise licensing platform:** Designed and owned the Angular frontend for a migration that reduced licensing costs by 80%. Lazy loading and code splitting cut initial load time by 30%.
+- **Reporting automation:** Built a security reporting dashboard. Automating SonarQube report collection across 15 services cut manual effort from two hours to five minutes.
+- **Elasticsearch dashboard:** Built an Angular UI for browsing indices, filtering documents and exporting results with AG Grid and typed API calls.
 
-## Code scaffolding
+## Run locally
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+Use a Node.js version supported by this repository's Angular 17 toolchain. Install the locked dependencies and start the development server:
 
-## Build
+```sh
+npm ci
+npm start
+```
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+Open `http://localhost:4200`. Run `npm test -- --watch=false --browsers=ChromeHeadless` with Chrome or Chromium available to run the unit tests.
 
-## Running unit tests
+To build with the GitHub Pages base path without deploying:
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
-
-## Running end-to-end tests
-
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
-
-## Further help
-
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+```sh
+npm run build -- --configuration production --base-href /Aadarsh-Portfolio/ --output-path dist/portfolio
+```
