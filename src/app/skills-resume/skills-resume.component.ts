@@ -13,7 +13,7 @@ export class SkillsResumeComponent {
     "title": "Tools, Testing & Delivery",
     "skillsList": [
         {
-            "title": "Ag-Grid Community, Bootstrap"
+            "title": "AG Grid Community, Bootstrap"
         },
         {
             "title": "Keycloak, MSAL, REST APIs"

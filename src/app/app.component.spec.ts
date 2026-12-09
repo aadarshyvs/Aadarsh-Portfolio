@@ -20,10 +20,27 @@ describe('AppComponent', () => {
     expect(app.title).toEqual('Aadarsh-Portfolio');
   });
 
-  it('should render title', () => {
+  it('shows the résumé-backed work and projects by default', () => {
     const fixture = TestBed.createComponent(AppComponent);
     fixture.detectChanges();
     const compiled = fixture.nativeElement as HTMLElement;
-    expect(compiled.querySelector('h1')?.textContent).toContain('Hello, Aadarsh-Portfolio');
+    expect(compiled.querySelector('h1')?.textContent).toContain('Aadarsh Yedire');
+    expect(compiled.textContent).toContain('Angular Tech Lead');
+    expect(compiled.textContent).toContain('Sep 2022');
+    expect(compiled.textContent).toContain('Elasticsearch Data Management Dashboard');
+    expect(compiled.querySelector('a[download], a[href$=".pdf"]')).toBeNull();
+  });
+  it('switches from experience to skills via the section control', () => {
+    const fixture = TestBed.createComponent(AppComponent);
+    fixture.detectChanges();
+    const compiled = fixture.nativeElement as HTMLElement;
+    const skills = Array.from(compiled.querySelectorAll('button')).find(
+      button => button.textContent?.includes('Professional Skills')
+    );
+    expect(skills).toBeDefined();
+    skills?.click();
+    fixture.detectChanges();
+    expect(skills?.getAttribute('aria-pressed')).toBe('true');
+    expect(compiled.querySelector('#portfolio-section')?.textContent).toContain('Standalone Components');
   });
 });
